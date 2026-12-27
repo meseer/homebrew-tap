@@ -1,22 +1,22 @@
 class Gaffer < Formula
   desc "Shared agent automation, adversarial PR review workflows, and onboarding CLI"
   homepage "https://github.com/meseer/gaffer"
-  version "0.6.3"
+  version "0.6.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/meseer/gaffer/releases/download/v0.6.3/gaffer_v0.6.3_darwin_arm64.tar.gz"
-      sha256 "335329e209e5481e353ed3ef79e2d0a483bb326193d5e504dba975f168e25c01"
+      url "https://github.com/meseer/gaffer/releases/download/v0.6.4/gaffer_v0.6.4_darwin_arm64.tar.gz"
+      sha256 "a84bd481be6ec5ee1b494bb4ed4deabd569a80b7207cc77719ac134156ba3495"
     else
-      url "https://github.com/meseer/gaffer/releases/download/v0.6.3/gaffer_v0.6.3_darwin_amd64.tar.gz"
-      sha256 "39b145e4a0d22c0a1a6c86472c94e8a40e9d968e79d9a0e59112011d6571b2fb"
+      url "https://github.com/meseer/gaffer/releases/download/v0.6.4/gaffer_v0.6.4_darwin_amd64.tar.gz"
+      sha256 "98bdf225ee3d7200adca13455027898028628a800111e1f6979aa2334c4b5fe1"
     end
   end
 
   on_linux do
-    url "https://github.com/meseer/gaffer/releases/download/v0.6.3/gaffer_v0.6.3_linux_amd64.tar.gz"
-    sha256 "f65de8a62bb2d08465e258dfe8ad99976714ed9106d34ac8f9f921a317248aa9"
+    url "https://github.com/meseer/gaffer/releases/download/v0.6.4/gaffer_v0.6.4_linux_amd64.tar.gz"
+    sha256 "58b222b78444bc17ed2ecba934fbe04022243ae5164531416627532970dffd90"
   end
 
   def install
